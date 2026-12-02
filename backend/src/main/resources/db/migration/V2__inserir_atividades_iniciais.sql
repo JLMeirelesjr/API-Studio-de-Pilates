@@ -1,0 +1,1 @@
+INSERT INTO atividade (nome) VALUES ('Pilates'), ('Yoga');

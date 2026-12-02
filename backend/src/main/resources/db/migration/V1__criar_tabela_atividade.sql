@@ -1,0 +1,5 @@
+CREATE TABLE atividade (
+    id    BIGSERIAL    PRIMARY KEY,
+    nome  VARCHAR(50)  NOT NULL UNIQUE,
+    ativa BOOLEAN      NOT NULL DEFAULT TRUE
+);
