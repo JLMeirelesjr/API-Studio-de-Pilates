@@ -4,7 +4,7 @@ spring:
 
   datasource:
     # Valores depois de ":" são padrões de DESENVOLVIMENTO LOCAL (banco do Docker).
-    url: ${DB_URL:jdbc:postgresql://localhost:5432/studio_pilates}
+    url: ${DB_URL:jdbc:postgresql://localhost:5433/studio_pilates}
     username: ${DB_USER:studio}
     password: ${DB_PASSWORD:studio_dev}
 
